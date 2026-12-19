@@ -1,0 +1,65 @@
+name: Build NolanDash APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out project
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Set up Android SDK tools
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android build tools
+        run: sdkmanager "build-tools;36.0.0"
+
+      - name: Download Apktool
+        run: |
+          curl -fL \
+            https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar \
+            -o apktool.jar
+
+      - name: Build APK
+        run: |
+          java -jar apktool.jar b . -o NolanDash17-unsigned.apk
+
+      - name: Create temporary signing key
+        run: |
+          keytool -genkeypair -v \
+            -keystore github-build.keystore \
+            -alias nolandash \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass android -keypass android \
+            -dname "CN=NolanDash GitHub Build"
+
+      - name: Sign APK
+        run: |
+          $ANDROID_HOME/build-tools/36.0.0/apksigner sign \
+            --ks github-build.keystore \
+            --ks-key-alias nolandash \
+            --ks-pass pass:android \
+            --key-pass pass:android \
+            --out NolanDash17-signed.apk \
+            NolanDash17-unsigned.apk
+          $ANDROID_HOME/build-tools/36.0.0/apksigner verify --verbose NolanDash17-signed.apk
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: NolanDash17-APK
+          path: NolanDash17-signed.apk
+          if-no-files-found: error

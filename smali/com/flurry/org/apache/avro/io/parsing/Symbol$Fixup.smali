@@ -1,0 +1,22 @@
+.class Lcom/flurry/org/apache/avro/io/parsing/Symbol$Fixup;
+.super Ljava/lang/Object;
+
+
+# instance fields
+.field public final pos:I
+
+.field public final symbols:[Lcom/flurry/org/apache/avro/io/parsing/Symbol;
+
+
+# direct methods
+.method public constructor <init>([Lcom/flurry/org/apache/avro/io/parsing/Symbol;I)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/flurry/org/apache/avro/io/parsing/Symbol$Fixup;->symbols:[Lcom/flurry/org/apache/avro/io/parsing/Symbol;
+
+    iput p2, p0, Lcom/flurry/org/apache/avro/io/parsing/Symbol$Fixup;->pos:I
+
+    return-void
+.end method

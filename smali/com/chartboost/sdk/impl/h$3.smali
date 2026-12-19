@@ -1,0 +1,37 @@
+.class Lcom/chartboost/sdk/impl/h$3;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lcom/chartboost/sdk/Libraries/e$b;
+
+
+# instance fields
+.field final synthetic a:Lcom/chartboost/sdk/impl/h;
+
+
+# direct methods
+.method constructor <init>(Lcom/chartboost/sdk/impl/h;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/chartboost/sdk/impl/h$3;->a:Lcom/chartboost/sdk/impl/h;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/chartboost/sdk/Libraries/a$a;Landroid/os/Bundle;)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/chartboost/sdk/impl/h$3;->a:Lcom/chartboost/sdk/impl/h;
+
+    invoke-static {v0, p1}, Lcom/chartboost/sdk/impl/h;->c(Lcom/chartboost/sdk/impl/h;Lcom/chartboost/sdk/Libraries/a$a;)V
+
+    iget-object v0, p0, Lcom/chartboost/sdk/impl/h$3;->a:Lcom/chartboost/sdk/impl/h;
+
+    invoke-static {v0, p1}, Lcom/chartboost/sdk/impl/h;->a(Lcom/chartboost/sdk/impl/h;Lcom/chartboost/sdk/Libraries/a$a;)V
+
+    return-void
+.end method

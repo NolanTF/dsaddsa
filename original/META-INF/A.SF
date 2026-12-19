@@ -1,0 +1,441 @@
+Signature-Version: 1.0
+Created-By: 21.0.13.1 (Ubuntu)
+SHA-256-Digest-Manifest: f3ny7xFz9y/sbEib98n+A4FEfixbkAakCGYqdEgoqtQ=
+SHA-256-Digest-Manifest-Main-Attributes: ULcgVTzfnc0f3yZVOg1JW6zmBCQBO4C
+ umaG4zXEt0bg=
+
+Name: assets/StayInsideMe.mp3
+SHA-256-Digest: DQkTQBXYt0qHddL26DYbHPwbmxVZI4L9XFy2JrbWZic=
+
+Name: assets/landEffect.plist
+SHA-256-Digest: DZHbawDz6npl/ERQGXW6eIlaAer35yRQgKA1yKQYyKs=
+
+Name: assets/GJ_GameSheet.png
+SHA-256-Digest: 3C5Bofb/x3kldyd+cN6HJm3MqCApcqnEoTeXSNrqdVs=
+
+Name: assets/explode_11.ogg
+SHA-256-Digest: dRNv55mgOaxv/8t+O8z9tzAcZuPCIC5VC+L4gdvBWLA=
+
+Name: assets/chatFont-hd.fnt
+SHA-256-Digest: 7KLtwn2ogftgrOcuCHKYaMiu1c6ptSQirPKqAp2oWBI=
+
+Name: assets/chatFont.fnt
+SHA-256-Digest: /7NbsAKABPK//bgbqXUN62JlLtUBCkwhdiLNXyEMR7k=
+
+Name: assets/floor.png
+SHA-256-Digest: 0+yP0E0ILSJJEsZKeG0iIaZoaekkuQ36zeRRftCOdq8=
+
+Name: assets/loadingCircle-hd.png
+SHA-256-Digest: yXrIkoJ1ZkuBjcBo4m36ssld+XpTYysyVqp5pbb8j/4=
+
+Name: assets/bumpEffect.plist
+SHA-256-Digest: 9oC03r4x6eT7BGRrg8iehN6aedkoAbzyq3gKTGjtbPI=
+
+Name: assets/gravityOverlay.png
+SHA-256-Digest: nEqHIXYBqDz4n0TldL+X2iFjv9G1bzDPCLHnNWjp+FQ=
+
+Name: assets/speedEffect.plist
+SHA-256-Digest: ffmLiy8/YG2cs6BS/eTsZwNFjcb84DLcL66fGK3kgU4=
+
+Name: assets/ringEffect.plist
+SHA-256-Digest: PkuefPzPB/M2ePvl3ePYZVS7k7cClmjhHAAKidibJUo=
+
+Name: assets/game_bg_01_001-hd.png
+SHA-256-Digest: 36P6h0opppUrWFz2hoKlOWlWwUZI/YkzCqkvIAbKU+w=
+
+Name: assets/GJ_button_04.png
+SHA-256-Digest: XcRS/WKJIB0ZvDi7aJkZxsPTj7PqeX23VnFznZOsNPo=
+
+Name: assets/goldFont-hd.fnt
+SHA-256-Digest: ar36nOPzPW4g6444PwCQyuCV79neOZ4BEFdgc09L49Q=
+
+Name: assets/bigFont-hd.fnt
+SHA-256-Digest: FJY6e6XH01ul0WoOZh/2FTHZLFl28kcD+YBvWqGhy2w=
+
+Name: assets/sliderthumbsel-hd.png
+SHA-256-Digest: dSIvVatzdT/NJSYpSpLh7/EssgSHOg49OT2zBJ105x8=
+
+Name: assets/endEffectPortal.plist
+SHA-256-Digest: AblDTd9uXOOuVBPs5tXxHi0pdEU9nmOqa60gydajMhA=
+
+Name: assets/objectDefinitions.plist
+SHA-256-Digest: pMU3dhMA4Il70BGximnhvYEh/CD7FCIO5WO4Imnt41Q=
+
+Name: assets/gk-icon.png
+SHA-256-Digest: RgFWcY68i6/wWitlbrQST+cPzm/I9aRN3FICT2Z/Bb4=
+
+Name: assets/sliderthumb.png
+SHA-256-Digest: z0E5DY9EhJoWdSniVFlzldI+80taUSn89cAeV2KayzY=
+
+Name: assets/glitterEffect.plist
+SHA-256-Digest: xp2XDrQM05dRNPfnZ12DHso6AjiEOF7J39wuh/40PhI=
+
+Name: assets/menuLoop.mp3
+SHA-256-Digest: rf49FrfcCm79/ITtIaJwoS/QINARBh+9UPBQDuag39E=
+
+Name: assets/fps_images-ipadhd.png
+SHA-256-Digest: 0faOSlzn6wz3hYnW8SYeAWtYBK80LAl10XYZABqNjz8=
+
+Name: assets/promo_mu.png
+SHA-256-Digest: bwKTp3eBXWIrcc6EoE1cRKfkCjDWl57EUtsr5xy9ns4=
+
+Name: assets/starEffect01.plist
+SHA-256-Digest: e6/QUsauFNiuo+QO/II6n2RSEz88FivwfrJH1hkEAKs=
+
+Name: assets/Skull_w_03.plist
+SHA-256-Digest: M2autEgXU8wuyuYsLCS2wG4UDMO43ajQfU8DvnEg5lE=
+
+Name: assets/GJ_LaunchSheet.plist
+SHA-256-Digest: wBaYHzaRGFaj7UZtpG3wHCPrRmjS795Kj101H9AX9FM=
+
+Name: assets/edit_barBG_001-hd.png
+SHA-256-Digest: 1ZFBbYaIm0IVYOqWnrTJJP3w8/q5R1/9txpH9g7cy0o=
+
+Name: assets/portalEffect04.plist
+SHA-256-Digest: 1lFQX3aYudUgcaP6YqhMMiB52k/keyzGjDBCioUA0Sw=
+
+Name: assets/GJ_gradientBG.png
+SHA-256-Digest: HiCi+EojhcUC9KJHwy/jTWVaqFDl/R2d4k/tsw2OmNo=
+
+Name: assets/BaseAfterBase.mp3
+SHA-256-Digest: glkdw+tKmr+ZSsBAjlBbJlUHr1V78Sde98vxpnEBn+Y=
+
+Name: assets/CantLetGo.mp3
+SHA-256-Digest: GvakqBp6JwV0ZV1m46VwqZcOAz5PbWz7PE2dhcVZJhs=
+
+Name: assets/GJ_LaunchSheet.png
+SHA-256-Digest: 3VcxRhYNQ46NKzWRHY+fBSGON3/xUq6o8BaE/GD5ep4=
+
+Name: res/drawable-mdpi/icon.png
+SHA-256-Digest: 4/r3RPUeVCSTaBM+tT9xrzDOy4NPJju5GBt7/hf+TCk=
+
+Name: assets/fps_images.png
+SHA-256-Digest: F7E6lW9k0I3hF6ClBKbb1UJA+E0ZeHko78so+DkpvjU=
+
+Name: assets/GJ_GameSheet.plist
+SHA-256-Digest: Gxy9UZzcXVKbTPs5fmGukqYxQPr1O7a51lSdpQGi0JI=
+
+Name: res/drawable-ldpi/icon.png
+SHA-256-Digest: /hjkm6RndK7YoBnASg+b4gzZiTuJxaVnHHfdpZCcuOs=
+
+Name: assets/playSound_01.ogg
+SHA-256-Digest: 3HLfCViRvBfOgzsyaN4xHcE/XhaowOqsg8KAa9yBitU=
+
+Name: resources.arsc
+SHA-256-Digest: SU1JFfV2pbPpR0/FFgHuXvDqng3+OPKMv0qjgOoNuRc=
+
+Name: assets/shipDragEffect.plist
+SHA-256-Digest: NrlsY3QigCz9OEhvAhXgv/on3VzJjm0Wogp37kY6GLw=
+
+Name: assets/square02_001.png
+SHA-256-Digest: 7q1RpS7lgxiwCtQmDNfN4VRLDKp67o9fcD6TxmxF2y0=
+
+Name: assets/GJ_button_01.png
+SHA-256-Digest: mqy1ZDmAX/KWMOXrIzd1JmhFclTiH78ISB+aJejXPfo=
+
+Name: assets/GJ_square01-hd.png
+SHA-256-Digest: o/W5/3kvxSwwjrLff6wV7HC6o6TPDs6jRON4+/guKJ4=
+
+Name: assets/square.png
+SHA-256-Digest: 2h0/BLy6/gk0xreVQ54JscBjbBdpkZK012C5o/lbr1Y=
+
+Name: AndroidManifest.xml
+SHA-256-Digest: n/2NAoiJYwXKR0fv00aReosrBBykthE31Yplme7hE7c=
+
+Name: assets/portalEffect01.plist
+SHA-256-Digest: 9VfqqfBQIaEkmFBZXxby0nMvzooxC7rcR+vcKk3LoRI=
+
+Name: assets/gk-icon-hd.png
+SHA-256-Digest: UhnXrtDjgK2/rISRYnl6vvWJbylF/Fs/eKiGot+SmlE=
+
+Name: assets/endStart_02.ogg
+SHA-256-Digest: JBmV1d2fR2lAMT/dFVr6T0o7Xs5C/khNrzf8E4XuJiM=
+
+Name: assets/GJ_button_03-hd.png
+SHA-256-Digest: t2GmMevlxvYhlg8DG6RW5aXt0x3IirX+1LbFEOlEkZI=
+
+Name: assets/GJ_square01.png
+SHA-256-Digest: c1lAU8pSIUpVPfFadx7zKpMSFgN7o5eM9pNmpZlAQR0=
+
+Name: assets/achievement_01.ogg
+SHA-256-Digest: tbCYt9jjUNFXtyjNLvnc1+4hgFmqajbxLKXC0v2XF48=
+
+Name: assets/GJ_button_02-hd.png
+SHA-256-Digest: BZVX9l6i6L5Cex6TTkkm3tSEi1SEJ8VspVjHX2OFTEQ=
+
+Name: assets/game_bg_01_001.png
+SHA-256-Digest: 1bs56pBRN01SDJ3ynYSXwIHhjgXhhZRfwD1riY+n4Bg=
+
+Name: assets/bigFont.fnt
+SHA-256-Digest: TSP/vor6oSxx3WHhYXmcQwbL38CvHknLia50mjdYcDo=
+
+Name: assets/CCControlColourPickerSpriteSheet-hd.png
+SHA-256-Digest: Txh9p+jn4LBydJMiIf+fdfk5Tnyp8pO4IH+QpgpSxl4=
+
+Name: assets/Cycles.mp3
+SHA-256-Digest: lVE/P+kS3Of46XLkw+ifLpysKRekKTGcRmtMGnVSvtI=
+
+Name: res/drawable-xhdpi/icon.png
+SHA-256-Digest: XJNoH7NZD36FNSy8C11mXTDFFMfyLBQbe/1qtXXL6ic=
+
+Name: res/drawable-hdpi/icon.png
+SHA-256-Digest: WYQbp/HSJQRdmNUszv1HB7US6H3WylSazjHYgjX58u8=
+
+Name: assets/smallDot-hd.png
+SHA-256-Digest: vkuSF2Wb6zsgnFCpbqUtQy5pau41OlA6w+HAGxSFgw8=
+
+Name: assets/Skull_w_02.plist
+SHA-256-Digest: gqxee0Sf4ssYaCY4kwD1l4uLM7qKDsiSwsZ1iLh4cFM=
+
+Name: assets/lvlupEffect.plist
+SHA-256-Digest: aznc4EQd9cXT6z5Zi+/8TQzxzKs3Ndc6sd2H3ewavic=
+
+Name: assets/fps_images-hd.png
+SHA-256-Digest: pvIkYJii1IMxsF1lOxVIfNIbnayj1Exz+mJKyzqQlw4=
+
+Name: assets/square02_small-hd.png
+SHA-256-Digest: FeeC4d8Yc+OkKJJDvy336U7RXf+UHviCk45KMLMfaVw=
+
+Name: assets/quitSound_01.ogg
+SHA-256-Digest: cqRCv+yQavYThrH7Xx33UExizz8jN5/pZoVHs0R3G90=
+
+Name: assets/chargeEffect.plist
+SHA-256-Digest: aSDeqDO3gmHJnWSV5CVj0Jn99N1zjja+NUQnqfQ6FhU=
+
+Name: assets/promo_boom-hd.png
+SHA-256-Digest: Tm/Tu67SdPnbxvStGfCoz+aQwJo+ytw5ICkRTldvCUQ=
+
+Name: assets/portalEffect02.plist
+SHA-256-Digest: amfswAI1+9ECczB9KEkFsrphrtQ1hSao3CyY3d+Z+80=
+
+Name: assets/GJ_GameSheet-hd.png
+SHA-256-Digest: 9hrU7xc2IEG9c17GEVkp44wTRPLTzgc12wExHqQf5EM=
+
+Name: assets/goldFont.png
+SHA-256-Digest: BOPakwU8iTaHjYCGzQtlRP7Ox5BQaBVgak+nhT30Rx8=
+
+Name: assets/sliderthumbsel.png
+SHA-256-Digest: BaKuVs7chDzaAn/0Fc0yfTo18Seg58zDxfNPYvoAQb4=
+
+Name: assets/GJ_button_03.png
+SHA-256-Digest: nwNo/vgCP/EbjQfj5t/xj0xj3lEdnLmIlikOcnNpWVQ=
+
+Name: assets/GJ_progressBar_001-hd.png
+SHA-256-Digest: /BTExelAP8JTu/MdQc1Vrj2bxWKIhDq1o2dnbGNqwws=
+
+Name: assets/starFall.plist
+SHA-256-Digest: qoTQNM8yAQJPVsTb3RcdG5Y4t//LmsCq/Hwmdi6wku0=
+
+Name: assets/sun.png
+SHA-256-Digest: vOUaoIpxyDky6PrE8EzsXv3FkdA7UVG8ADNtEMLIpuU=
+
+Name: assets/groundSquare_001.png
+SHA-256-Digest: jKuRAjexoZGhdsHaIvgKSxftfec4r+L/Po21l0oQjFg=
+
+Name: assets/square03_001.png
+SHA-256-Digest: FCvNHfzQndeKiKnxeq3vd5dkHoQysvPuonjaRRCIY2k=
+
+Name: assets/streak.png
+SHA-256-Digest: xm9LhAhqeFwZFmgRvsdRGrtx1UdQdgOnDWHO/VpCwn4=
+
+Name: assets/GJ_GameSheet-hd.plist
+SHA-256-Digest: ePVbhzWf8A1rOmNu8gBHuvmZdNv40UXwwvTPJIdjOLQ=
+
+Name: assets/floor-hd.png
+SHA-256-Digest: M1tVIqP/ppQufbDaXE+Jy1A/iiKXhaq9mNrI+4nOjeo=
+
+Name: assets/chatFont-hd.png
+SHA-256-Digest: w84eOJVx6KP/V28zl94Esupvcy5hILu6YTaES4Z5GnA=
+
+Name: assets/dragEffect.plist
+SHA-256-Digest: TSkoIY1NKnCy3Xmv6RhPNXv50cdLWEmDnB+nBBa5gu4=
+
+Name: assets/Skull_w_01.plist
+SHA-256-Digest: nBnL5lqv6B8eSzkZdDNolMMERah64AzqBJXrKNFLH6k=
+
+Name: assets/stoneHit.plist
+SHA-256-Digest: Prcs9H9eHxeCh5+0di3+zUP5+2pJcPixQzZ3QAzGQ64=
+
+Name: assets/CCControlColourPickerSpriteSheet.png
+SHA-256-Digest: FNLAJc144nnHukYGl9Vl0kDQpdO/iw+TyXqp5H/2pRs=
+
+Name: assets/levelComplete01.plist
+SHA-256-Digest: cY0TlbRuEYekxw1D/LBjhTuupRzjIaU0upZk+rRRkQo=
+
+Name: assets/firework.plist
+SHA-256-Digest: FiCrsB7R4ByZX9QGDhhDyejLREMhL8X3Rod315SMJSA=
+
+Name: assets/groundSquare_001-hd.png
+SHA-256-Digest: Emn3DtqABBUc3wt31G3r9/jmZauUo4jSJokbMpj4wj4=
+
+Name: assets/loadingCircle.png
+SHA-256-Digest: BJuKpC3rd6OOn+2t8KbwWn0wsU9/5nVuYLzObMLCkOQ=
+
+Name: assets/portalEffect03.plist
+SHA-256-Digest: ZN44EnLxRauKfyi6QPn3783wyfBRd99SIDOgZoYHSEM=
+
+Name: assets/slidergroove_02.png
+SHA-256-Digest: oUkNsHKEWm1MM5y5vam6R5K2TSH9KvzAHHvRIFB1b0s=
+
+Name: assets/square02_001-hd.png
+SHA-256-Digest: AT1RIp9U8YZWidgZA7zjOmKJe9bhybKC7dJZDrXRb34=
+
+Name: assets/chatFont.png
+SHA-256-Digest: wziKKxLflBtChuShFUMQBLVQxj/l7D0Z9wMeIaS4QK8=
+
+Name: assets/BackOnTrack.mp3
+SHA-256-Digest: uCeNjGGRkZsvCMpc41G322YJhbwM5JU7pIkrw3xy8pM=
+
+Name: assets/goldFont-hd.png
+SHA-256-Digest: NBSCCFchzwg69FPF/ZSZ61iL50T0OPEZWNqyrSDiipE=
+
+Name: assets/GJ_gradientBG-hd.png
+SHA-256-Digest: JXFsA4HXYYDsXUU8RmSkqr/R5wfCzPVf9SE3MEO9qVU=
+
+Name: assets/slidergroove_02-hd.png
+SHA-256-Digest: EVTnlbfpGhlEkx4Qy7BIP1HeVWJfhW7ayHxqPLf3aGQ=
+
+Name: assets/bigFont-hd.png
+SHA-256-Digest: XrSlRZKkPmOJjQEi3fJsE1tf/wslzqOJIa69/3d1gJg=
+
+Name: assets/StereoMadness.mp3
+SHA-256-Digest: KKgf8aAC5detal2GvI57yFbTxXSyjYQe1cM81Q+HXhU=
+
+Name: assets/edit_barBG_001.png
+SHA-256-Digest: pmN+RY1OiQpKxMn8zd2G9ZaCOKT/HHjtbK2E0GtYaLk=
+
+Name: assets/explodeEffect.plist
+SHA-256-Digest: gxoS+G/UKzSVQnFRi6GP72iq16cUBBkXhonsLra8ND0=
+
+Name: assets/square04_001.png
+SHA-256-Digest: vvuGjcYCqQB8Acdl0WFkl8Wtknb751KnjUb1oMYAIyY=
+
+Name: assets/square02b_001-hd.png
+SHA-256-Digest: H28qzgvLhaOEsBVRJ8w0OOvNS4nAKBl7YSRW9btSnMA=
+
+Name: assets/sliderBar.png
+SHA-256-Digest: fIe3kDWZPq/HNqnGnUCLeyJbAUyRvK2uMAk1jIK6AI0=
+
+Name: assets/square02b_001.png
+SHA-256-Digest: uHyIEgklvRuj7ardJJKHJeGrT/Ae+b4HHrjdtaMlsBo=
+
+Name: assets/slidergroove-hd.png
+SHA-256-Digest: Nm92FMz/OSbu1Z9cLoCiCsGEQMSsBVWsgx00sXmQBrk=
+
+Name: assets/sliderthumb-hd.png
+SHA-256-Digest: XUiT6R/We+7dd5YBS3lQOcXgSjM4yqy/TrAkA7Mpzzk=
+
+Name: assets/TimeMachine.mp3
+SHA-256-Digest: LbGZutc0IxUYwAtbWPpsi2Oi3bR6DNhc7PvRd7HBX5Y=
+
+Name: assets/CCControlColourPickerSpriteSheet-hd.plist
+SHA-256-Digest: f0tp3PZswxJye/nZ/hEgVOOaGjLakg+KX7NjZe5T4Sc=
+
+Name: assets/GJ_moveSBtn-hd.png
+SHA-256-Digest: Qa+hB167hQnOl/WoUtQfvr33S9MO7a+R7s1Z1GzG0BI=
+
+Name: assets/trailEffect.plist
+SHA-256-Digest: d9APowKsujrd4ihzi8qb2kAYqBT+y/hm/8BNbi6Hoq8=
+
+Name: assets/square01_001-hd.png
+SHA-256-Digest: tq7WZm0Nv1DvR5NiNUkUUe020LSBSp5Ps1rytVdSVio=
+
+Name: assets/GJ_LaunchSheet-hd.png
+SHA-256-Digest: eCr/qCe5zCHw2t+4iRemTty1CzbZ8uwAsC+k5gr3ErI=
+
+Name: assets/square04_001-hd.png
+SHA-256-Digest: qm5llXsKhc5ald9ITnJlnrna7qOz1kmXPaXwoedWQ+w=
+
+Name: assets/square01_001.png
+SHA-256-Digest: fuR0dTyZUJJgJIy1vgUcF8NUEfM5XqXNu7lhh4Mu2l0=
+
+Name: assets/AchievementsDesc.plist
+SHA-256-Digest: N2jzCWCS+gMSZaQ9brIjCMShMqbr2XPeX1RAqRHKYiU=
+
+Name: assets/GJ_moveSBtn.png
+SHA-256-Digest: M56q+5SbSfncYGyWBXTFy3ad1oL9SXiE7CAYjuaRJHg=
+
+Name: assets/GJ_progressBar_001.png
+SHA-256-Digest: RLFD7HVsQ/ty6lxMLzdRUbr79NEorTbFrMCkbIDRp68=
+
+Name: assets/GJ_button_01-hd.png
+SHA-256-Digest: caHLGRspFrfr59le8wFyfJrtSvK/TnfPuTvMCaHqACA=
+
+Name: assets/GJ_button_04-hd.png
+SHA-256-Digest: 7j5coNFOegnDquGGmZMEvHy5j0wGugTsgWmp5FOwhvw=
+
+Name: assets/sliderBar-hd.png
+SHA-256-Digest: 853WWAl07kbGZM/AxctCiT55KFLNCIPf600G3k+hQqU=
+
+Name: lib/armeabi/libgame.so
+SHA-256-Digest: Am8Pd6amWBf5cuBlQWuINMUaNV0CT/+Mf4Vinm+sCis=
+
+Name: assets/promo_mm.png
+SHA-256-Digest: nVRHa3G7dIgg23oEkzWVhtDAmkK7S2MamMEfWD/7svQ=
+
+Name: assets/GJ_moveBtn.png
+SHA-256-Digest: XJ3yPjiGuA3K286a60HcLGRGgmaDf46Uz4S1WqoMmpM=
+
+Name: assets/starEffect.plist
+SHA-256-Digest: XWvQWF4Zy9mRAuWDVq0p346Kiglt+K8G8hkICV4LGbM=
+
+Name: assets/glitterEffectIcon.plist
+SHA-256-Digest: gB/Dyjk3Jy27vqwb75H6skE0N88qj/tQbFU7NE3Yx6o=
+
+Name: assets/GJ_LaunchSheet-hd.plist
+SHA-256-Digest: WJURoWO66mwQ1NSKAO0N0uSLtmeyVszx8mvmeSRHVtg=
+
+Name: assets/slidergroove.png
+SHA-256-Digest: qndaKsTgqazPedzKVjSD9AKACnQXSnnCvVnasvWkLJc=
+
+Name: assets/promo_mm-hd.png
+SHA-256-Digest: qpATfYwH7iEopI4GkUuoY09QwfShwcWIn8kw5wQzfDQ=
+
+Name: assets/goldFont.fnt
+SHA-256-Digest: Dk0DPrwO7OISAp6WTSRMiSDyYoXYYQe0FCsVCaXzH1k=
+
+Name: assets/DryOut.mp3
+SHA-256-Digest: bHNKrhqLDqCCyC+ZZOsXuWJgI6hjEs4odz6gEpJLPt8=
+
+Name: assets/Polargeist.mp3
+SHA-256-Digest: rK5EeNm9nwhTCjWdLx6/LiXJU5IDCWwfNIqdhNS+97U=
+
+Name: assets/streakDWhite.png
+SHA-256-Digest: DpgLhy+NGTQvv8VrbKwgsP8Rtt+CbW9ejj8UJtzJy2Q=
+
+Name: assets/gravityOverlay-hd.png
+SHA-256-Digest: I7KYo4aLNgr3ypjNYQnqhcPBq6Xx+Qg8RrN0bUno25Q=
+
+Name: assets/square02_small.png
+SHA-256-Digest: EmV56EH2AvPqcOAMPWthS2/u2cCnA2JW2liEGABai38=
+
+Name: assets/bigFont.png
+SHA-256-Digest: I39mfAXS/EHVMvupT8M3ZCJaf2ye4lgf2zFpsX/INPM=
+
+Name: assets/smallDot.png
+SHA-256-Digest: xXIlWVY3AD96OoNExNsaMcLs50bLBMY8vKv0DK+V528=
+
+Name: assets/GJ_button_02.png
+SHA-256-Digest: Y4lM/rPjH7QfdsoI3zQvSH3EbAut7UC6EyhlDCY0afM=
+
+Name: assets/GJ_moveBtn-hd.png
+SHA-256-Digest: LGNu8lQXEeAqiTpAg6bCE+/GM135B6yQ4OSFMoT1X4E=
+
+Name: assets/promo_mu-hd.png
+SHA-256-Digest: NwgnAMsWy79qCrggehWCOXiDfQC8kJey/H7z3xUKvdE=
+
+Name: assets/CCControlColourPickerSpriteSheet.plist
+SHA-256-Digest: PvvjwIMMlcayeGD2hvncppHOJsE63aags2GxWiob2S8=
+
+Name: assets/promo_boom.png
+SHA-256-Digest: p1lPmtb7Iy6BMBSNArMQGyaMihGtneQ8AYWZlERAahU=
+
+Name: assets/square03_001-hd.png
+SHA-256-Digest: Ch1cEJZa3bNLQbXB4oy1R3ySO5/ThgYbSN/YjsZHf4I=
+
+Name: assets/Jumper.mp3
+SHA-256-Digest: GSXm4VKhaRiJQtl5c2faKyZmu4iRsSL9oN4+Z+5/g30=
+
+Name: classes.dex
+SHA-256-Digest: dgBkYbBPYvVth8VcS95Jcn55DRkpJrnKxPvQFtRuzOA=
+

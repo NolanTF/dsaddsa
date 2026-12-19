@@ -1,0 +1,135 @@
+.class public abstract Lcom/flurry/org/codehaus/jackson/map/SerializerFactory;
+.super Ljava/lang/Object;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract createKeySerializer(Lcom/flurry/org/codehaus/jackson/map/SerializationConfig;Lcom/flurry/org/codehaus/jackson/type/JavaType;Lcom/flurry/org/codehaus/jackson/map/BeanProperty;)Lcom/flurry/org/codehaus/jackson/map/JsonSerializer;
+.end method
+
+.method public abstract createSerializer(Lcom/flurry/org/codehaus/jackson/map/SerializationConfig;Lcom/flurry/org/codehaus/jackson/type/JavaType;Lcom/flurry/org/codehaus/jackson/map/BeanProperty;)Lcom/flurry/org/codehaus/jackson/map/JsonSerializer;
+.end method
+
+.method public final createSerializer(Lcom/flurry/org/codehaus/jackson/type/JavaType;Lcom/flurry/org/codehaus/jackson/map/SerializationConfig;)Lcom/flurry/org/codehaus/jackson/map/JsonSerializer;
+    .locals 2
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    const/4 v0, 0x0
+
+    :try_start_0
+    invoke-virtual {p0, p2, p1, v0}, Lcom/flurry/org/codehaus/jackson/map/SerializerFactory;->createSerializer(Lcom/flurry/org/codehaus/jackson/map/SerializationConfig;Lcom/flurry/org/codehaus/jackson/type/JavaType;Lcom/flurry/org/codehaus/jackson/map/BeanProperty;)Lcom/flurry/org/codehaus/jackson/map/JsonSerializer;
+    :try_end_0
+    .catch Lcom/flurry/org/codehaus/jackson/map/JsonMappingException; {:try_start_0 .. :try_end_0} :catch_0
+
+    move-result-object v0
+
+    return-object v0
+
+    :catch_0
+    move-exception v0
+
+    new-instance v1, Lcom/flurry/org/codehaus/jackson/map/RuntimeJsonMappingException;
+
+    invoke-direct {v1, v0}, Lcom/flurry/org/codehaus/jackson/map/RuntimeJsonMappingException;-><init>(Lcom/flurry/org/codehaus/jackson/map/JsonMappingException;)V
+
+    throw v1
+.end method
+
+.method public abstract createTypeSerializer(Lcom/flurry/org/codehaus/jackson/map/SerializationConfig;Lcom/flurry/org/codehaus/jackson/type/JavaType;Lcom/flurry/org/codehaus/jackson/map/BeanProperty;)Lcom/flurry/org/codehaus/jackson/map/TypeSerializer;
+.end method
+
+.method public final createTypeSerializer(Lcom/flurry/org/codehaus/jackson/type/JavaType;Lcom/flurry/org/codehaus/jackson/map/SerializationConfig;)Lcom/flurry/org/codehaus/jackson/map/TypeSerializer;
+    .locals 2
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    const/4 v0, 0x0
+
+    :try_start_0
+    invoke-virtual {p0, p2, p1, v0}, Lcom/flurry/org/codehaus/jackson/map/SerializerFactory;->createTypeSerializer(Lcom/flurry/org/codehaus/jackson/map/SerializationConfig;Lcom/flurry/org/codehaus/jackson/type/JavaType;Lcom/flurry/org/codehaus/jackson/map/BeanProperty;)Lcom/flurry/org/codehaus/jackson/map/TypeSerializer;
+    :try_end_0
+    .catch Lcom/flurry/org/codehaus/jackson/map/JsonMappingException; {:try_start_0 .. :try_end_0} :catch_0
+
+    move-result-object v0
+
+    return-object v0
+
+    :catch_0
+    move-exception v0
+
+    new-instance v1, Ljava/lang/RuntimeException;
+
+    invoke-direct {v1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw v1
+.end method
+
+.method public abstract getConfig()Lcom/flurry/org/codehaus/jackson/map/SerializerFactory$Config;
+.end method
+
+.method public final withAdditionalKeySerializers(Lcom/flurry/org/codehaus/jackson/map/Serializers;)Lcom/flurry/org/codehaus/jackson/map/SerializerFactory;
+    .locals 1
+
+    invoke-virtual {p0}, Lcom/flurry/org/codehaus/jackson/map/SerializerFactory;->getConfig()Lcom/flurry/org/codehaus/jackson/map/SerializerFactory$Config;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1}, Lcom/flurry/org/codehaus/jackson/map/SerializerFactory$Config;->withAdditionalKeySerializers(Lcom/flurry/org/codehaus/jackson/map/Serializers;)Lcom/flurry/org/codehaus/jackson/map/SerializerFactory$Config;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Lcom/flurry/org/codehaus/jackson/map/SerializerFactory;->withConfig(Lcom/flurry/org/codehaus/jackson/map/SerializerFactory$Config;)Lcom/flurry/org/codehaus/jackson/map/SerializerFactory;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final withAdditionalSerializers(Lcom/flurry/org/codehaus/jackson/map/Serializers;)Lcom/flurry/org/codehaus/jackson/map/SerializerFactory;
+    .locals 1
+
+    invoke-virtual {p0}, Lcom/flurry/org/codehaus/jackson/map/SerializerFactory;->getConfig()Lcom/flurry/org/codehaus/jackson/map/SerializerFactory$Config;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1}, Lcom/flurry/org/codehaus/jackson/map/SerializerFactory$Config;->withAdditionalSerializers(Lcom/flurry/org/codehaus/jackson/map/Serializers;)Lcom/flurry/org/codehaus/jackson/map/SerializerFactory$Config;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Lcom/flurry/org/codehaus/jackson/map/SerializerFactory;->withConfig(Lcom/flurry/org/codehaus/jackson/map/SerializerFactory$Config;)Lcom/flurry/org/codehaus/jackson/map/SerializerFactory;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public abstract withConfig(Lcom/flurry/org/codehaus/jackson/map/SerializerFactory$Config;)Lcom/flurry/org/codehaus/jackson/map/SerializerFactory;
+.end method
+
+.method public final withSerializerModifier(Lcom/flurry/org/codehaus/jackson/map/ser/BeanSerializerModifier;)Lcom/flurry/org/codehaus/jackson/map/SerializerFactory;
+    .locals 1
+
+    invoke-virtual {p0}, Lcom/flurry/org/codehaus/jackson/map/SerializerFactory;->getConfig()Lcom/flurry/org/codehaus/jackson/map/SerializerFactory$Config;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1}, Lcom/flurry/org/codehaus/jackson/map/SerializerFactory$Config;->withSerializerModifier(Lcom/flurry/org/codehaus/jackson/map/ser/BeanSerializerModifier;)Lcom/flurry/org/codehaus/jackson/map/SerializerFactory$Config;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Lcom/flurry/org/codehaus/jackson/map/SerializerFactory;->withConfig(Lcom/flurry/org/codehaus/jackson/map/SerializerFactory$Config;)Lcom/flurry/org/codehaus/jackson/map/SerializerFactory;
+
+    move-result-object v0
+
+    return-object v0
+.end method

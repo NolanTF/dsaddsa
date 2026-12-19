@@ -1,0 +1,71 @@
+.class public abstract Lcom/flurry/org/codehaus/jackson/map/ser/impl/SimpleBeanPropertyFilter;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lcom/flurry/org/codehaus/jackson/map/ser/BeanPropertyFilter;
+
+
+# direct methods
+.method protected constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static filterOutAllExcept(Ljava/util/Set;)Lcom/flurry/org/codehaus/jackson/map/ser/impl/SimpleBeanPropertyFilter;
+    .locals 1
+
+    new-instance v0, Lcom/flurry/org/codehaus/jackson/map/ser/impl/SimpleBeanPropertyFilter$FilterExceptFilter;
+
+    invoke-direct {v0, p0}, Lcom/flurry/org/codehaus/jackson/map/ser/impl/SimpleBeanPropertyFilter$FilterExceptFilter;-><init>(Ljava/util/Set;)V
+
+    return-object v0
+.end method
+
+.method public static varargs filterOutAllExcept([Ljava/lang/String;)Lcom/flurry/org/codehaus/jackson/map/ser/impl/SimpleBeanPropertyFilter;
+    .locals 2
+
+    new-instance v0, Ljava/util/HashSet;
+
+    array-length v1, p0
+
+    invoke-direct {v0, v1}, Ljava/util/HashSet;-><init>(I)V
+
+    invoke-static {v0, p0}, Ljava/util/Collections;->addAll(Ljava/util/Collection;[Ljava/lang/Object;)Z
+
+    new-instance v1, Lcom/flurry/org/codehaus/jackson/map/ser/impl/SimpleBeanPropertyFilter$FilterExceptFilter;
+
+    invoke-direct {v1, v0}, Lcom/flurry/org/codehaus/jackson/map/ser/impl/SimpleBeanPropertyFilter$FilterExceptFilter;-><init>(Ljava/util/Set;)V
+
+    return-object v1
+.end method
+
+.method public static serializeAllExcept(Ljava/util/Set;)Lcom/flurry/org/codehaus/jackson/map/ser/impl/SimpleBeanPropertyFilter;
+    .locals 1
+
+    new-instance v0, Lcom/flurry/org/codehaus/jackson/map/ser/impl/SimpleBeanPropertyFilter$SerializeExceptFilter;
+
+    invoke-direct {v0, p0}, Lcom/flurry/org/codehaus/jackson/map/ser/impl/SimpleBeanPropertyFilter$SerializeExceptFilter;-><init>(Ljava/util/Set;)V
+
+    return-object v0
+.end method
+
+.method public static varargs serializeAllExcept([Ljava/lang/String;)Lcom/flurry/org/codehaus/jackson/map/ser/impl/SimpleBeanPropertyFilter;
+    .locals 2
+
+    new-instance v0, Ljava/util/HashSet;
+
+    array-length v1, p0
+
+    invoke-direct {v0, v1}, Ljava/util/HashSet;-><init>(I)V
+
+    invoke-static {v0, p0}, Ljava/util/Collections;->addAll(Ljava/util/Collection;[Ljava/lang/Object;)Z
+
+    new-instance v1, Lcom/flurry/org/codehaus/jackson/map/ser/impl/SimpleBeanPropertyFilter$SerializeExceptFilter;
+
+    invoke-direct {v1, v0}, Lcom/flurry/org/codehaus/jackson/map/ser/impl/SimpleBeanPropertyFilter$SerializeExceptFilter;-><init>(Ljava/util/Set;)V
+
+    return-object v1
+.end method

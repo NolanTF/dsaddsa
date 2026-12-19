@@ -1,0 +1,18 @@
+version: 3.0.3
+apkFileName: NolanDash UFO v2.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 8
+  targetSdkVersion: 37
+versionInfo:
+  versionCode: 4
+  versionName: 1.02
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- mp3
+- ogg
+- png
